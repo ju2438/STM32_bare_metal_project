@@ -1,0 +1,5 @@
+r
+loadfile main.elf
+r
+g
+exit
